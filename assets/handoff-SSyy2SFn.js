@@ -1,0 +1,18 @@
+import{c as e,o as t,t as n}from"./button-QydK9YqT.js";import{t as r}from"./admin-store-CbGNvmQq.js";import{c as i,o as a}from"./index-BpFu34W3.js";var o=e(),s=a.replace(/\/$/,``),c=`Express Appliances is live. No Grok login.
+
+Shop: ${s}
+Your desk: ${s}/ops
+PIN: ${r} (last four of your cell)
+
+Hours: Mon–Sat 10–8, Sun 11–6
+Delivery: $50/item, refrigerators $100. Distance can change it.
+
+iPhone shop: Safari → Share → Add to Home Screen
+iPhone desk: open ${s}/ops → Share → Add to Home Screen (name it Express Ops)
+
+Android: Chrome → ⋮ → Add to Home screen. Do shop, then do /ops.
+
+Eve (Ask Eve, bottom left) answers hours and delivery.
+Today tab: Approve or Skip the daily email. Leads = people you type in.
+
+${i.owner} ${i.ownerPhonePretty}`;function l(){return(0,o.jsxs)(`div`,{className:`mx-auto max-w-xl px-4 py-12 sm:px-6`,children:[(0,o.jsx)(`p`,{className:`text-xs font-semibold uppercase tracking-[0.22em] text-brand`,children:`Clean handoff`}),(0,o.jsxs)(`h1`,{className:`mt-2 font-display text-4xl font-semibold tracking-tight`,children:[`For `,i.owner]}),(0,o.jsx)(`p`,{className:`mt-3 text-ink-soft`,children:`You do not need Grok, GitHub, or anyone else’s login. This phone and this PIN run the store.`}),(0,o.jsxs)(`section`,{className:`mt-8 rounded-xl bg-surface p-5 ring-1 ring-line`,children:[(0,o.jsx)(`h2`,{className:`font-display text-2xl font-semibold`,children:`Links`}),(0,o.jsxs)(`ul`,{className:`mt-3 list-disc space-y-2 pl-5 text-sm`,children:[(0,o.jsxs)(`li`,{children:[`Shop: `,(0,o.jsx)(`a`,{className:`font-semibold text-brand`,href:s,children:s})]}),(0,o.jsxs)(`li`,{children:[`Your desk: `,(0,o.jsxs)(`a`,{className:`font-semibold text-brand`,href:`${s}/ops`,children:[s,`/ops`]})]}),(0,o.jsxs)(`li`,{children:[`PIN: `,r]})]})]}),(0,o.jsxs)(`section`,{className:`mt-6 rounded-xl bg-surface p-5 ring-1 ring-line`,children:[(0,o.jsx)(`h2`,{className:`font-display text-2xl font-semibold`,children:`iPhone`}),(0,o.jsxs)(`ul`,{className:`mt-3 list-disc space-y-2 pl-5 text-sm`,children:[(0,o.jsx)(`li`,{children:`Open the shop in Safari — not in Grok.`}),(0,o.jsx)(`li`,{children:`Tap Share (square with the arrow).`}),(0,o.jsx)(`li`,{children:`Tap Add to Home Screen. Name it Express Appliances.`}),(0,o.jsxs)(`li`,{children:[`Open `,s,`/ops in Safari. Same steps. Name it Express Ops.`]})]})]}),(0,o.jsxs)(`section`,{className:`mt-6 rounded-xl bg-surface p-5 ring-1 ring-line`,children:[(0,o.jsx)(`h2`,{className:`font-display text-2xl font-semibold`,children:`Android / Chrome`}),(0,o.jsxs)(`ul`,{className:`mt-3 list-disc space-y-2 pl-5 text-sm`,children:[(0,o.jsx)(`li`,{children:`Open the shop in Chrome.`}),(0,o.jsx)(`li`,{children:`Tap the three dots → Add to Home screen or Install app.`}),(0,o.jsxs)(`li`,{children:[`Then open `,s,`/ops and install again as Express Ops.`]})]})]}),(0,o.jsxs)(`section`,{className:`mt-6 rounded-xl bg-surface p-5 ring-1 ring-line`,children:[(0,o.jsx)(`h2`,{className:`font-display text-2xl font-semibold`,children:`Every day`}),(0,o.jsxs)(`ul`,{className:`mt-3 list-disc space-y-2 pl-5 text-sm`,children:[(0,o.jsx)(`li`,{children:`Ops → Today → Approve or Skip the deal Eve wrote.`}),(0,o.jsx)(`li`,{children:`Floor → New piece when a unit hits the floor.`}),(0,o.jsx)(`li`,{children:`Leads → type people who asked for sale texts. Download the sheet anytime.`}),(0,o.jsx)(`li`,{children:`Ask Eve (bottom left) for hours, delivery, or “how do I post a sale.”`}),(0,o.jsx)(`li`,{children:`If a button will not tap, Eve closes leftover overlays. Pull to refresh once.`})]})]}),(0,o.jsx)(`a`,{href:t(i.ownerPhone,c),className:`mt-8 block`,children:(0,o.jsxs)(n,{size:`lg`,className:`w-full`,children:[`Text this to `,i.ownerPhonePretty]})})]})}export{l as component};
