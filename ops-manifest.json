@@ -1,0 +1,14 @@
+{
+  "name": "Express Ops",
+  "short_name": "Express Ops",
+  "description": "Martez Mitchell — Express Appliances operations, delivery, and run sheet.",
+  "start_url": "/ops",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1B1613",
+  "theme_color": "#1B1613",
+  "icons": [
+    { "src": "/icons/ops-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/ops-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
