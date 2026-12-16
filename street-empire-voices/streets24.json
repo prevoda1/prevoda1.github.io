@@ -1,0 +1,978 @@
+{
+ "nashville": [
+  {
+   "name": "Broadway",
+   "short": "Broadway",
+   "oldIndex": 0
+  },
+  {
+   "name": "5th Avenue",
+   "short": "5th Ave",
+   "oldIndex": 1
+  },
+  {
+   "name": "4th Avenue North",
+   "short": "4th Ave N",
+   "oldIndex": 2
+  },
+  {
+   "name": "2nd Avenue North",
+   "short": "2nd Ave N",
+   "oldIndex": 3
+  },
+  {
+   "name": "Printers Alley",
+   "short": "Printers Alley",
+   "oldIndex": 4
+  },
+  {
+   "name": "Church Street",
+   "short": "Church St",
+   "oldIndex": 5
+  },
+  {
+   "name": "Rosa L. Parks Boulevard",
+   "short": "Rosa Parks Blvd",
+   "oldIndex": 7
+  },
+  {
+   "name": "Jefferson Street",
+   "short": "Jefferson St",
+   "oldIndex": 8
+  },
+  {
+   "name": "Dickerson Pike",
+   "short": "Dickerson Pk",
+   "oldIndex": 11
+  },
+  {
+   "name": "Gallatin Pike",
+   "short": "Gallatin Pk",
+   "oldIndex": 12
+  },
+  {
+   "name": "Main Street (East Nashville)",
+   "short": "Main St",
+   "oldIndex": 13
+  },
+  {
+   "name": "Murfreesboro Pike",
+   "short": "Murfreesboro Pk",
+   "oldIndex": 17
+  },
+  {
+   "name": "12th Avenue South",
+   "short": "12th Ave S",
+   "oldIndex": 21
+  },
+  {
+   "name": "Belmont Boulevard",
+   "short": "Belmont Blvd",
+   "oldIndex": 22
+  },
+  {
+   "name": "Division Street",
+   "short": "Division St",
+   "oldIndex": 24
+  },
+  {
+   "name": "Demonbreun Street",
+   "short": "Demonbreun St",
+   "oldIndex": 25
+  },
+  {
+   "name": "Music Square West",
+   "short": "Music Square West",
+   "oldIndex": 26
+  },
+  {
+   "name": "West End Avenue",
+   "short": "West End Ave",
+   "oldIndex": 27
+  },
+  {
+   "name": "Charlotte Avenue",
+   "short": "Charlotte Ave",
+   "oldIndex": 29
+  },
+  {
+   "name": "Clarksville Pike",
+   "short": "Clarksville Pk",
+   "oldIndex": 30
+  },
+  {
+   "name": "Trinity Lane",
+   "short": "Trinity Lane",
+   "oldIndex": 31
+  },
+  {
+   "name": "Lebanon Pike",
+   "short": "Lebanon Pk",
+   "oldIndex": 33
+  },
+  {
+   "name": "Nolensville Pike",
+   "short": "Nolensville Pk",
+   "oldIndex": 34
+  },
+  {
+   "name": "Antioch Pike",
+   "short": "Antioch Pk",
+   "oldIndex": 35
+  }
+ ],
+ "chattanooga": [
+  {
+   "name": "Market Street",
+   "short": "Market St",
+   "oldIndex": 0
+  },
+  {
+   "name": "Broad Street",
+   "short": "Broad St",
+   "oldIndex": 1
+  },
+  {
+   "name": "Chestnut Street",
+   "short": "Chestnut St",
+   "oldIndex": 2
+  },
+  {
+   "name": "Georgia Avenue",
+   "short": "Georgia Ave",
+   "oldIndex": 4
+  },
+  {
+   "name": "Main Street",
+   "short": "Main St",
+   "oldIndex": 5
+  },
+  {
+   "name": "Martin Luther King Boulevard",
+   "short": "MLK Blvd",
+   "oldIndex": 6
+  },
+  {
+   "name": "McCallie Avenue",
+   "short": "McCallie Ave",
+   "oldIndex": 7
+  },
+  {
+   "name": "Bailey Avenue",
+   "short": "Bailey Ave",
+   "oldIndex": 8
+  },
+  {
+   "name": "Glass Street",
+   "short": "Glass St",
+   "oldIndex": 10
+  },
+  {
+   "name": "Roosevelt Street",
+   "short": "Roosevelt St",
+   "oldIndex": 11
+  },
+  {
+   "name": "4th Avenue",
+   "short": "4th Ave",
+   "oldIndex": 13
+  },
+  {
+   "name": "Rossville Avenue",
+   "short": "Rossville Ave",
+   "oldIndex": 17
+  },
+  {
+   "name": "Rossville Boulevard",
+   "short": "Rossville Blvd",
+   "oldIndex": 18
+  },
+  {
+   "name": "East Main Street",
+   "short": "East Main St",
+   "oldIndex": 20
+  },
+  {
+   "name": "Brainerd Road",
+   "short": "Brainerd Rd",
+   "oldIndex": 22
+  },
+  {
+   "name": "East Brainerd Road",
+   "short": "East Brainerd Rd",
+   "oldIndex": 23
+  },
+  {
+   "name": "Ringgold Road",
+   "short": "Ringgold Rd",
+   "oldIndex": 26
+  },
+  {
+   "name": "Frazier Avenue",
+   "short": "Frazier Ave",
+   "oldIndex": 27
+  },
+  {
+   "name": "Dayton Boulevard",
+   "short": "Dayton Blvd",
+   "oldIndex": 29
+  },
+  {
+   "name": "Hixson Pike",
+   "short": "Hixson Pk",
+   "oldIndex": 30
+  },
+  {
+   "name": "Signal Mountain Road",
+   "short": "Signal Mtn Rd",
+   "oldIndex": 31
+  },
+  {
+   "name": "Barton Avenue",
+   "short": "Barton Ave",
+   "oldIndex": 33
+  },
+  {
+   "name": "Riverfront Parkway",
+   "short": "Riverfront Pkwy",
+   "oldIndex": 34
+  },
+  {
+   "name": "East 11th Street",
+   "short": "East 11th St",
+   "oldIndex": 35
+  }
+ ],
+ "knoxville": [
+  {
+   "name": "Gay Street",
+   "short": "Gay St",
+   "oldIndex": 0
+  },
+  {
+   "name": "Market Street",
+   "short": "Market St",
+   "oldIndex": 1
+  },
+  {
+   "name": "Union Avenue",
+   "short": "Union Ave",
+   "oldIndex": 3
+  },
+  {
+   "name": "Henley Street",
+   "short": "Henley St",
+   "oldIndex": 5
+  },
+  {
+   "name": "Summit Hill Drive",
+   "short": "Summit Hill Dr",
+   "oldIndex": 6
+  },
+  {
+   "name": "Magnolia Avenue",
+   "short": "Magnolia Ave",
+   "oldIndex": 8
+  },
+  {
+   "name": "Martin Luther King Jr. Avenue",
+   "short": "MLK Ave",
+   "oldIndex": 9
+  },
+  {
+   "name": "McCalla Avenue",
+   "short": "McCalla Ave",
+   "oldIndex": 12
+  },
+  {
+   "name": "Asheville Highway",
+   "short": "Asheville Hwy",
+   "oldIndex": 14
+  },
+  {
+   "name": "Rutledge Pike",
+   "short": "Rutledge Pk",
+   "oldIndex": 15
+  },
+  {
+   "name": "Broadway",
+   "short": "Broadway",
+   "oldIndex": 17
+  },
+  {
+   "name": "Central Street",
+   "short": "Central St",
+   "oldIndex": 18
+  },
+  {
+   "name": "Jackson Avenue",
+   "short": "Jackson Ave",
+   "oldIndex": 19
+  },
+  {
+   "name": "Tazewell Pike",
+   "short": "Tazewell Pk",
+   "oldIndex": 21
+  },
+  {
+   "name": "Western Avenue",
+   "short": "Western Ave",
+   "oldIndex": 22
+  },
+  {
+   "name": "Middlebrook Pike",
+   "short": "Middlebrook Pk",
+   "oldIndex": 23
+  },
+  {
+   "name": "Kingston Pike",
+   "short": "Kingston Pk",
+   "oldIndex": 24
+  },
+  {
+   "name": "Cumberland Avenue",
+   "short": "Cumberland Ave",
+   "oldIndex": 25
+  },
+  {
+   "name": "University Avenue",
+   "short": "University Ave",
+   "oldIndex": 27
+  },
+  {
+   "name": "Sutherland Avenue",
+   "short": "Sutherland Ave",
+   "oldIndex": 28
+  },
+  {
+   "name": "Chapman Highway",
+   "short": "Chapman Hwy",
+   "oldIndex": 31
+  },
+  {
+   "name": "Sevier Avenue",
+   "short": "Sevier Ave",
+   "oldIndex": 32
+  },
+  {
+   "name": "South Knoxville Boulevard",
+   "short": "S Knoxville Blvd",
+   "oldIndex": 34
+  },
+  {
+   "name": "Alcoa Highway",
+   "short": "Alcoa Hwy",
+   "oldIndex": 35
+  }
+ ],
+ "birmingham": [
+  {
+   "name": "4th Avenue North",
+   "short": "4th Ave N",
+   "oldIndex": 0
+  },
+  {
+   "name": "3rd Avenue North",
+   "short": "3rd Ave N",
+   "oldIndex": 1
+  },
+  {
+   "name": "2nd Avenue North",
+   "short": "2nd Ave N",
+   "oldIndex": 2
+  },
+  {
+   "name": "1st Avenue North",
+   "short": "1st Ave N",
+   "oldIndex": 3
+  },
+  {
+   "name": "19th Street North",
+   "short": "19th St N",
+   "oldIndex": 5
+  },
+  {
+   "name": "20th Street North",
+   "short": "20th St N",
+   "oldIndex": 6
+  },
+  {
+   "name": "Richard Arrington Jr. Boulevard North",
+   "short": "R. Arrington Blvd",
+   "oldIndex": 8
+  },
+  {
+   "name": "Morris Avenue",
+   "short": "Morris Ave",
+   "oldIndex": 10
+  },
+  {
+   "name": "8th Avenue North",
+   "short": "8th Ave N",
+   "oldIndex": 13
+  },
+  {
+   "name": "Finley Boulevard",
+   "short": "Finley Blvd",
+   "oldIndex": 15
+  },
+  {
+   "name": "Lomb Avenue",
+   "short": "Lomb Ave",
+   "oldIndex": 16
+  },
+  {
+   "name": "Avenue E Ensley",
+   "short": "Ave E Ensley",
+   "oldIndex": 17
+  },
+  {
+   "name": "20th Street Ensley",
+   "short": "20th St Ensley",
+   "oldIndex": 19
+  },
+  {
+   "name": "Bessemer Road",
+   "short": "Bessemer Rd",
+   "oldIndex": 20
+  },
+  {
+   "name": "Graymont Avenue",
+   "short": "Graymont Ave",
+   "oldIndex": 21
+  },
+  {
+   "name": "Titusville Boulevard",
+   "short": "Titusville Blvd",
+   "oldIndex": 22
+  },
+  {
+   "name": "Daniel Payne Drive",
+   "short": "Daniel Payne Dr",
+   "oldIndex": 23
+  },
+  {
+   "name": "Carraway Boulevard",
+   "short": "Carraway Blvd",
+   "oldIndex": 24
+  },
+  {
+   "name": "1st Avenue South",
+   "short": "1st Ave S",
+   "oldIndex": 26
+  },
+  {
+   "name": "20th Street South",
+   "short": "20th St S",
+   "oldIndex": 29
+  },
+  {
+   "name": "University Boulevard",
+   "short": "University Blvd",
+   "oldIndex": 30
+  },
+  {
+   "name": "Highland Avenue",
+   "short": "Highland Ave",
+   "oldIndex": 31
+  },
+  {
+   "name": "Clairmont Avenue",
+   "short": "Clairmont Ave",
+   "oldIndex": 32
+  },
+  {
+   "name": "Green Springs Highway",
+   "short": "Green Springs Hwy",
+   "oldIndex": 33
+  }
+ ],
+ "dayton": [
+  {
+   "name": "West Third Street",
+   "short": "West Third St",
+   "oldIndex": 0
+  },
+  {
+   "name": "West Second Street",
+   "short": "West Second St",
+   "oldIndex": 1
+  },
+  {
+   "name": "West Fifth Street",
+   "short": "West Fifth St",
+   "oldIndex": 2
+  },
+  {
+   "name": "Germantown Street",
+   "short": "Germantown St",
+   "oldIndex": 3
+  },
+  {
+   "name": "Westwood Avenue",
+   "short": "Westwood Ave",
+   "oldIndex": 4
+  },
+  {
+   "name": "Hoover Avenue",
+   "short": "Hoover Ave",
+   "oldIndex": 5
+  },
+  {
+   "name": "Gettysburg Avenue",
+   "short": "Gettysburg Ave",
+   "oldIndex": 6
+  },
+  {
+   "name": "James H. McGee Boulevard",
+   "short": "McGee Blvd",
+   "oldIndex": 7
+  },
+  {
+   "name": "Salem Avenue",
+   "short": "Salem Ave",
+   "oldIndex": 8
+  },
+  {
+   "name": "Grand Avenue",
+   "short": "Grand Ave",
+   "oldIndex": 10
+  },
+  {
+   "name": "Edwin C. Moses Boulevard",
+   "short": "Edwin Moses Blvd",
+   "oldIndex": 13
+  },
+  {
+   "name": "Main Street",
+   "short": "Main St",
+   "oldIndex": 14
+  },
+  {
+   "name": "Jefferson Street",
+   "short": "Jefferson St",
+   "oldIndex": 15
+  },
+  {
+   "name": "Ludlow Street",
+   "short": "Ludlow St",
+   "oldIndex": 16
+  },
+  {
+   "name": "Wilkinson Street",
+   "short": "Wilkinson St",
+   "oldIndex": 17
+  },
+  {
+   "name": "Monument Avenue",
+   "short": "Monument Ave",
+   "oldIndex": 18
+  },
+  {
+   "name": "Keowee Street",
+   "short": "Keowee St",
+   "oldIndex": 19
+  },
+  {
+   "name": "Troy Street",
+   "short": "Troy St",
+   "oldIndex": 21
+  },
+  {
+   "name": "Linden Avenue",
+   "short": "Linden Ave",
+   "oldIndex": 24
+  },
+  {
+   "name": "Xenia Avenue",
+   "short": "Xenia Ave",
+   "oldIndex": 26
+  },
+  {
+   "name": "Wayne Avenue",
+   "short": "Wayne Ave",
+   "oldIndex": 27
+  },
+  {
+   "name": "Brown Street",
+   "short": "Brown St",
+   "oldIndex": 28
+  },
+  {
+   "name": "Patterson Boulevard",
+   "short": "Patterson Blvd",
+   "oldIndex": 30
+  },
+  {
+   "name": "Riverside Drive",
+   "short": "Riverside Dr",
+   "oldIndex": 35
+  }
+ ],
+ "miami": [
+  {
+   "name": "Biscayne Boulevard",
+   "short": "Biscayne Blvd",
+   "oldIndex": 0
+  },
+  {
+   "name": "NE 2nd Avenue",
+   "short": "NE 2nd Ave",
+   "oldIndex": 1
+  },
+  {
+   "name": "NW 62nd Street",
+   "short": "NW 62nd St",
+   "oldIndex": 3
+  },
+  {
+   "name": "NW 7th Avenue",
+   "short": "NW 7th Ave",
+   "oldIndex": 5
+  },
+  {
+   "name": "NW 12th Avenue",
+   "short": "NW 12th Ave",
+   "oldIndex": 7
+  },
+  {
+   "name": "NW 17th Avenue",
+   "short": "NW 17th Ave",
+   "oldIndex": 8
+  },
+  {
+   "name": "NW 27th Avenue",
+   "short": "NW 27th Ave",
+   "oldIndex": 9
+  },
+  {
+   "name": "NW 2nd Avenue",
+   "short": "NW 2nd Ave",
+   "oldIndex": 10
+  },
+  {
+   "name": "NW 14th Street",
+   "short": "NW 14th St",
+   "oldIndex": 12
+  },
+  {
+   "name": "NW 36th Street",
+   "short": "NW 36th St",
+   "oldIndex": 14
+  },
+  {
+   "name": "NW 79th Street",
+   "short": "NW 79th St",
+   "oldIndex": 15
+  },
+  {
+   "name": "NW 119th Street",
+   "short": "NW 119th St",
+   "oldIndex": 17
+  },
+  {
+   "name": "NW 183rd Street",
+   "short": "NW 183rd St",
+   "oldIndex": 18
+  },
+  {
+   "name": "Opa-locka Boulevard",
+   "short": "Opa-locka Blvd",
+   "oldIndex": 19
+  },
+  {
+   "name": "W Flagler Street",
+   "short": "W Flagler St",
+   "oldIndex": 21
+  },
+  {
+   "name": "SW 8th Street (Calle Ocho)",
+   "short": "SW 8th St",
+   "oldIndex": 22
+  },
+  {
+   "name": "Brickell Avenue",
+   "short": "Brickell Ave",
+   "oldIndex": 24
+  },
+  {
+   "name": "Miami Avenue",
+   "short": "Miami Ave",
+   "oldIndex": 25
+  },
+  {
+   "name": "Coral Way",
+   "short": "Coral Way",
+   "oldIndex": 26
+  },
+  {
+   "name": "Grand Avenue (Coconut Grove)",
+   "short": "Grand Ave",
+   "oldIndex": 29
+  },
+  {
+   "name": "US-1 (South Dixie Highway)",
+   "short": "US-1",
+   "oldIndex": 31
+  },
+  {
+   "name": "Le Jeune Road",
+   "short": "Le Jeune Rd",
+   "oldIndex": 32
+  },
+  {
+   "name": "Ocean Drive",
+   "short": "Ocean Dr",
+   "oldIndex": 34
+  },
+  {
+   "name": "Collins Avenue",
+   "short": "Collins Ave",
+   "oldIndex": 35
+  }
+ ],
+ "lasvegas": [
+  {
+   "name": "Fremont Street",
+   "short": "Fremont St",
+   "oldIndex": 0
+  },
+  {
+   "name": "Las Vegas Boulevard",
+   "short": "Las Vegas Blvd",
+   "oldIndex": 1
+  },
+  {
+   "name": "Main Street (Downtown)",
+   "short": "Main St",
+   "oldIndex": 2
+  },
+  {
+   "name": "3rd Street (Downtown)",
+   "short": "3rd St",
+   "oldIndex": 3
+  },
+  {
+   "name": "Ogden Avenue",
+   "short": "Ogden Ave",
+   "oldIndex": 4
+  },
+  {
+   "name": "Stewart Avenue",
+   "short": "Stewart Ave",
+   "oldIndex": 5
+  },
+  {
+   "name": "Jackson Avenue",
+   "short": "Jackson Ave",
+   "oldIndex": 6
+  },
+  {
+   "name": "D Street",
+   "short": "D St",
+   "oldIndex": 7
+  },
+  {
+   "name": "Martin Luther King Boulevard",
+   "short": "MLK Blvd",
+   "oldIndex": 12
+  },
+  {
+   "name": "Bonanza Road",
+   "short": "Bonanza Rd",
+   "oldIndex": 13
+  },
+  {
+   "name": "Owens Avenue",
+   "short": "Owens Ave",
+   "oldIndex": 14
+  },
+  {
+   "name": "Lake Mead Boulevard",
+   "short": "Lake Mead Blvd",
+   "oldIndex": 15
+  },
+  {
+   "name": "Washington Avenue",
+   "short": "Washington Ave",
+   "oldIndex": 17
+  },
+  {
+   "name": "Rancho Drive",
+   "short": "Rancho Dr",
+   "oldIndex": 18
+  },
+  {
+   "name": "Charleston Boulevard",
+   "short": "Charleston Blvd",
+   "oldIndex": 19
+  },
+  {
+   "name": "Sahara Avenue",
+   "short": "Sahara Ave",
+   "oldIndex": 20
+  },
+  {
+   "name": "Decatur Boulevard",
+   "short": "Decatur Blvd",
+   "oldIndex": 21
+  },
+  {
+   "name": "Valley View Boulevard",
+   "short": "Valley View Blvd",
+   "oldIndex": 24
+  },
+  {
+   "name": "Paradise Road",
+   "short": "Paradise Rd",
+   "oldIndex": 26
+  },
+  {
+   "name": "Maryland Parkway",
+   "short": "Maryland Pkwy",
+   "oldIndex": 27
+  },
+  {
+   "name": "Flamingo Road",
+   "short": "Flamingo Rd",
+   "oldIndex": 28
+  },
+  {
+   "name": "Tropicana Avenue",
+   "short": "Tropicana Ave",
+   "oldIndex": 30
+  },
+  {
+   "name": "Eastern Avenue",
+   "short": "Eastern Ave",
+   "oldIndex": 33
+  },
+  {
+   "name": "Boulder Highway",
+   "short": "Boulder Hwy",
+   "oldIndex": 34
+  }
+ ],
+ "newyork": [
+  {
+   "name": "Marcy Avenue",
+   "short": "Marcy Ave",
+   "oldIndex": 0
+  },
+  {
+   "name": "Flushing Avenue",
+   "short": "Flushing Ave",
+   "oldIndex": 1
+  },
+  {
+   "name": "Myrtle Avenue",
+   "short": "Myrtle Ave",
+   "oldIndex": 2
+  },
+  {
+   "name": "Broadway (Brooklyn)",
+   "short": "Broadway",
+   "oldIndex": 3
+  },
+  {
+   "name": "Throop Avenue",
+   "short": "Throop Ave",
+   "oldIndex": 4
+  },
+  {
+   "name": "Tompkins Avenue",
+   "short": "Tompkins Ave",
+   "oldIndex": 5
+  },
+  {
+   "name": "Lewis Avenue",
+   "short": "Lewis Ave",
+   "oldIndex": 6
+  },
+  {
+   "name": "Marcus Garvey Boulevard",
+   "short": "Marcus Garvey Blvd",
+   "oldIndex": 7
+  },
+  {
+   "name": "Malcolm X Boulevard",
+   "short": "Malcolm X Blvd",
+   "oldIndex": 8
+  },
+  {
+   "name": "Ralph Avenue",
+   "short": "Ralph Ave",
+   "oldIndex": 10
+  },
+  {
+   "name": "Rockaway Avenue",
+   "short": "Rockaway Ave",
+   "oldIndex": 13
+  },
+  {
+   "name": "Fulton Street",
+   "short": "Fulton St",
+   "oldIndex": 15
+  },
+  {
+   "name": "Atlantic Avenue",
+   "short": "Atlantic Ave",
+   "oldIndex": 16
+  },
+  {
+   "name": "Gates Avenue",
+   "short": "Gates Ave",
+   "oldIndex": 17
+  },
+  {
+   "name": "Nostrand Avenue",
+   "short": "Nostrand Ave",
+   "oldIndex": 19
+  },
+  {
+   "name": "Bedford Avenue",
+   "short": "Bedford Ave",
+   "oldIndex": 20
+  },
+  {
+   "name": "Franklin Avenue",
+   "short": "Franklin Ave",
+   "oldIndex": 21
+  },
+  {
+   "name": "Classon Avenue",
+   "short": "Classon Ave",
+   "oldIndex": 22
+  },
+  {
+   "name": "DeKalb Avenue",
+   "short": "DeKalb Ave",
+   "oldIndex": 27
+  },
+  {
+   "name": "Lafayette Avenue",
+   "short": "Lafayette Ave",
+   "oldIndex": 28
+  },
+  {
+   "name": "Putnam Avenue",
+   "short": "Putnam Ave",
+   "oldIndex": 30
+  },
+  {
+   "name": "Jefferson Avenue (Brooklyn)",
+   "short": "Jefferson Ave",
+   "oldIndex": 31
+  },
+  {
+   "name": "Hancock Street",
+   "short": "Hancock St",
+   "oldIndex": 32
+  },
+  {
+   "name": "Halsey Street",
+   "short": "Halsey St",
+   "oldIndex": 33
+  }
+ ]
+}

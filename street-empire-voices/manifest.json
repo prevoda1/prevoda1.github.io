@@ -1,0 +1,403 @@
+{
+  "version": 2,
+  "updated": "2026-12-16",
+  "base": "https://prevoda1.github.io/street-empire-voices/",
+  "format": "base64 text of audio/mpeg; decode then play",
+  "events": [
+    "intro",
+    "roll",
+    "take",
+    "rent",
+    "fightwin",
+    "lose",
+    "toll",
+    "daily"
+  ],
+  "crew": {
+    "tex": {
+      "name": "Tex",
+      "clips": [
+        {
+          "id": "tex-sig",
+          "file": "tex.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "Aye mane, this my block now. Run me my bag or get ran off the map, ya heard me?",
+          "secs": 5.7
+        },
+        {
+          "id": "tex-roll",
+          "file": "tex-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Shake 'em up, mane! Bones finna talk, and they talkin' cash.",
+          "secs": 4.4
+        },
+        {
+          "id": "tex-take",
+          "file": "tex-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "Plant the flag, mane. This whole block belong to Tex now, ya dig?",
+          "secs": 4.7
+        },
+        {
+          "id": "tex-rent",
+          "file": "tex-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Run that rent, mane. Every corner pay the toll, straight up.",
+          "secs": 4.1
+        },
+        {
+          "id": "tex-lose",
+          "file": "tex-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Aw, that's cap, mane. Pay 'em, then we spin back and take it all.",
+          "secs": 4.8
+        }
+      ]
+    },
+    "lish": {
+      "name": "Lish Da Kid",
+      "clips": [
+        {
+          "id": "lish-sig",
+          "file": "lish-da-kid.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "We outside, bruh! Bones hot, bag fat, and we ain't leavin' till the streetlights cut off!",
+          "secs": 5.3
+        },
+        {
+          "id": "lish-roll",
+          "file": "lish-da-kid-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Throw 'em, bruh! Big rollin', big steppin', let's go!",
+          "secs": 3.8
+        },
+        {
+          "id": "lish-take",
+          "file": "lish-da-kid-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "Lish Da Kid just took the block! Tell the whole city, bruh!",
+          "secs": 3.9
+        },
+        {
+          "id": "lish-rent",
+          "file": "lish-da-kid-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Bag came in fat, bruh. Y'all pay the kid, period.",
+          "secs": 4.2
+        },
+        {
+          "id": "lish-lose",
+          "file": "lish-da-kid-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Man, that's a bad beat. I ain't trippin', we bounce back quick.",
+          "secs": 4.8
+        }
+      ]
+    },
+    "madet": {
+      "name": "Made-T",
+      "clips": [
+        {
+          "id": "madet-sig",
+          "file": "made-t.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "Dade County don't play, bro. No lackin' on my side. Pay the toll or catch the heat.",
+          "secs": 6
+        },
+        {
+          "id": "madet-roll",
+          "file": "made-t-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Roll it, bro. Biscayne heat, big moves only, no lackin'.",
+          "secs": 4.5
+        },
+        {
+          "id": "madet-take",
+          "file": "made-t-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "Say less, bro. Made-T own this strip now. Dade on top.",
+          "secs": 4.6
+        },
+        {
+          "id": "madet-rent",
+          "file": "made-t-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Pay the toll, bro. Little Haiti to Overtown, everything taxed.",
+          "secs": 4.4
+        },
+        {
+          "id": "madet-lose",
+          "file": "made-t-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Tch, they got that one, bro. Stay down till we come up.",
+          "secs": 3.6
+        }
+      ]
+    },
+    "tazor": {
+      "name": "Tazor",
+      "clips": [
+        {
+          "id": "tazor-sig",
+          "file": "tazor.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "Say less. Run them bones. Third Street, Germantown, all mine by sundown, on everything.",
+          "secs": 6.3
+        },
+        {
+          "id": "tazor-roll",
+          "file": "tazor-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Shake them bones, folk. Magic City, we rollin' heavy.",
+          "secs": 4
+        },
+        {
+          "id": "tazor-take",
+          "file": "tazor-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "On everything, this block mine now. Tazor run the Ham.",
+          "secs": 4.4
+        },
+        {
+          "id": "tazor-rent",
+          "file": "tazor-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Collect, folk. Fourth Avenue payin', and I ain't askin' twice.",
+          "secs": 4.2
+        },
+        {
+          "id": "tazor-lose",
+          "file": "tazor-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Took an L, folk. Ain't nothin'. We slide back stronger.",
+          "secs": 3.7
+        }
+      ]
+    },
+    "dino": {
+      "name": "Dino",
+      "clips": [
+        {
+          "id": "dino-sig",
+          "file": "dino.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "Yo, son, word to Marcy, the bones don't lie. You on my avenue now, B. Pay up.",
+          "secs": 6.1
+        },
+        {
+          "id": "dino-roll",
+          "file": "dino-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Yo, roll them bones, B. Marcy watchin', make it count.",
+          "secs": 4.4
+        },
+        {
+          "id": "dino-take",
+          "file": "dino-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "Word to Marcy, this block is mine now, son. Deadass.",
+          "secs": 4.3
+        },
+        {
+          "id": "dino-rent",
+          "file": "dino-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Run me my paper, B. Flushing Ave rent, no shorts.",
+          "secs": 4.2
+        },
+        {
+          "id": "dino-lose",
+          "file": "dino-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Yo, that's a hit, son. We regroup and come back harder.",
+          "secs": 4.4
+        }
+      ]
+    },
+    "trill": {
+      "name": "Trill",
+      "clips": [
+        {
+          "id": "trill-sig",
+          "file": "trill.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "Run it back, homie. Fremont lights, high stakes, and I'm feelin' real lucky tonight.",
+          "secs": 5.8
+        },
+        {
+          "id": "trill-roll",
+          "file": "trill-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Let it ride, homie. Fremont lights, big money on the table.",
+          "secs": 4.1
+        },
+        {
+          "id": "trill-take",
+          "file": "trill-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "House always wins, homie, and the house is me now.",
+          "secs": 3.7
+        },
+        {
+          "id": "trill-rent",
+          "file": "trill-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Cash out, homie. The Strip paid in full tonight.",
+          "secs": 3.2
+        },
+        {
+          "id": "trill-lose",
+          "file": "trill-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Bad hand, homie. Shuffle up, we takin' it back.",
+          "secs": 3.6
+        }
+      ]
+    },
+    "jsmooth": {
+      "name": "J Smooth",
+      "clips": [
+        {
+          "id": "jsmooth-sig",
+          "file": "j-smooth.b64.txt",
+          "events": [
+            "intro",
+            "take",
+            "fightwin"
+          ],
+          "text": "Easy, dun. Myrtle to Flushing, rent's due on every corner. No shorts, no excuses.",
+          "secs": 6
+        },
+        {
+          "id": "jsmooth-roll",
+          "file": "j-smooth-roll.b64.txt",
+          "events": [
+            "roll"
+          ],
+          "text": "Easy now, dun. Smooth roll, let the bones do the talkin'.",
+          "secs": 4.6
+        },
+        {
+          "id": "jsmooth-take",
+          "file": "j-smooth-take.b64.txt",
+          "events": [
+            "take",
+            "fightwin"
+          ],
+          "text": "Myrtle Ave belong to J Smooth now, dun. Real quiet, real smooth.",
+          "secs": 6.1
+        },
+        {
+          "id": "jsmooth-rent",
+          "file": "j-smooth-rent.b64.txt",
+          "events": [
+            "rent",
+            "daily"
+          ],
+          "text": "Rent's due, dun. Every corner, every floor, no excuses.",
+          "secs": 5.4
+        },
+        {
+          "id": "jsmooth-lose",
+          "file": "j-smooth-lose.b64.txt",
+          "events": [
+            "lose",
+            "toll"
+          ],
+          "text": "Took a loss, dun. Keep it smooth, we get it back.",
+          "secs": 4
+        }
+      ]
+    }
+  }
+}
