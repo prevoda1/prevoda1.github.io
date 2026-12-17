@@ -1,0 +1,6 @@
+Concrete Crown (Street Empire theme) - beat-hiphop.mp3.b64
+Made: 2026-12-17 for Street Empire (Denarius Arrington).
+How it was made: written as code (beat.py) that builds every sound from math - sine-wave 808 bass and kick, filtered noise snares/claps/hi-hats, additive-synth dark piano, detuned saw string pad. F minor, 84 BPM, 8-bar loop (22.9 s).
+What it does NOT contain: no samples, no loops, no sample packs, no AI music service output, no melody or lyrics from any existing song, no third-party audio of any kind.
+Ownership: 100% original. Owned by Denarius Arrington / Street Empire. Free to use commercially in the game, trailers, App Store and Google Play listings.
+File: base64 text of audio/mpeg (128 kbps stereo). SHA-256 of the decoded MP3: 1f77a90836acb4324a8a21eb272f619167b78165b3bdf513b679e0a8e1edc36e

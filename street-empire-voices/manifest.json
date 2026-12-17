@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated": "2026-12-16",
+  "version": 3,
+  "updated": "2026-12-17",
   "base": "https://prevoda1.github.io/street-empire-voices/",
   "format": "base64 text of audio/mpeg; decode then play",
   "events": [
@@ -19,37 +19,37 @@
       "clips": [
         {
           "id": "tex-sig",
-          "file": "tex.b64.txt",
+          "file": "tex-sig-v3.b64.txt",
           "events": [
             "intro",
             "take",
             "fightwin"
           ],
           "text": "Aye mane, this my block now. Run me my bag or get ran off the map, ya heard me?",
-          "secs": 5.7
+          "secs": 5.6
         },
         {
           "id": "tex-roll",
-          "file": "tex-roll.b64.txt",
+          "file": "tex-roll-v3.b64.txt",
           "events": [
             "roll"
           ],
           "text": "Shake 'em up, mane! Bones finna talk, and they talkin' cash.",
-          "secs": 4.4
+          "secs": 4.8
         },
         {
           "id": "tex-take",
-          "file": "tex-take.b64.txt",
+          "file": "tex-take-v3.b64.txt",
           "events": [
             "take",
             "fightwin"
           ],
           "text": "Plant the flag, mane. This whole block belong to Tex now, ya dig?",
-          "secs": 4.7
+          "secs": 4.8
         },
         {
           "id": "tex-rent",
-          "file": "tex-rent.b64.txt",
+          "file": "tex-rent-v3.b64.txt",
           "events": [
             "rent",
             "daily"
@@ -59,62 +59,63 @@
         },
         {
           "id": "tex-lose",
-          "file": "tex-lose.b64.txt",
+          "file": "tex-lose-v3.b64.txt",
           "events": [
             "lose",
             "toll"
           ],
           "text": "Aw, that's cap, mane. Pay 'em, then we spin back and take it all.",
-          "secs": 4.8
+          "secs": 5.1
         }
-      ]
+      ],
+      "voice": "Drag Jackson (deep, raspy Southern)"
     },
     "lish": {
       "name": "Lish Da Kid",
       "clips": [
         {
           "id": "lish-sig",
-          "file": "lish-da-kid.b64.txt",
+          "file": "lish-sig-v3.b64.txt",
           "events": [
             "intro",
             "take",
             "fightwin"
           ],
           "text": "We outside, bruh! Bones hot, bag fat, and we ain't leavin' till the streetlights cut off!",
-          "secs": 5.3
+          "secs": 6.3
         },
         {
           "id": "lish-roll",
-          "file": "lish-da-kid-roll.b64.txt",
+          "file": "lish-roll-v3.b64.txt",
           "events": [
             "roll"
           ],
           "text": "Throw 'em, bruh! Big rollin', big steppin', let's go!",
-          "secs": 3.8
+          "secs": 4
         },
         {
           "id": "lish-take",
-          "file": "lish-da-kid-take.b64.txt",
+          "file": "lish-take-v3.b64.txt",
           "events": [
             "take",
             "fightwin"
           ],
           "text": "Lish Da Kid just took the block! Tell the whole city, bruh!",
-          "secs": 3.9
+          "secs": 4.2
         },
         {
           "id": "lish-rent",
-          "file": "lish-da-kid-rent.b64.txt",
+          "file": "lish-rent-v3.b64.txt",
           "events": [
             "rent",
             "daily"
           ],
           "text": "Bag came in fat, bruh. Y'all pay the kid, period.",
-          "secs": 4.2
+          "secs": 4.4
         },
         {
           "id": "lish-lose",
-          "file": "lish-da-kid-lose.b64.txt",
+          "file": "lish-lose-v3.b64.txt",
           "events": [
             "lose",
             "toll"
@@ -122,54 +123,55 @@
           "text": "Man, that's a bad beat. I ain't trippin', we bounce back quick.",
           "secs": 4.8
         }
-      ]
+      ],
+      "voice": "Jamal: From the Streets (gritty, militant urban)"
     },
     "madet": {
       "name": "Made-T",
       "clips": [
         {
           "id": "madet-sig",
-          "file": "made-t.b64.txt",
+          "file": "madet-sig-v3.b64.txt",
           "events": [
             "intro",
             "take",
             "fightwin"
           ],
           "text": "Dade County don't play, bro. No lackin' on my side. Pay the toll or catch the heat.",
-          "secs": 6
+          "secs": 5.4
         },
         {
           "id": "madet-roll",
-          "file": "made-t-roll.b64.txt",
+          "file": "madet-roll-v3.b64.txt",
           "events": [
             "roll"
           ],
           "text": "Roll it, bro. Biscayne heat, big moves only, no lackin'.",
-          "secs": 4.5
+          "secs": 4.4
         },
         {
           "id": "madet-take",
-          "file": "made-t-take.b64.txt",
+          "file": "madet-take-v3.b64.txt",
           "events": [
             "take",
             "fightwin"
           ],
           "text": "Say less, bro. Made-T own this strip now. Dade on top.",
-          "secs": 4.6
+          "secs": 4.4
         },
         {
           "id": "madet-rent",
-          "file": "made-t-rent.b64.txt",
+          "file": "madet-rent-v3.b64.txt",
           "events": [
             "rent",
             "daily"
           ],
           "text": "Pay the toll, bro. Little Haiti to Overtown, everything taxed.",
-          "secs": 4.4
+          "secs": 4.3
         },
         {
           "id": "madet-lose",
-          "file": "made-t-lose.b64.txt",
+          "file": "madet-lose-v3.b64.txt",
           "events": [
             "lose",
             "toll"
@@ -177,7 +179,8 @@
           "text": "Tch, they got that one, bro. Stay down till we come up.",
           "secs": 3.6
         }
-      ]
+      ],
+      "voice": "Amaziyah (deep, gritty, commanding)"
     },
     "tazor": {
       "name": "Tazor",
@@ -232,7 +235,8 @@
           "text": "Took an L, folk. Ain't nothin'. We slide back stronger.",
           "secs": 3.7
         }
-      ]
+      ],
+      "voice": "Jamal - Raw & Gritty (kept)"
     },
     "dino": {
       "name": "Dino",
@@ -287,14 +291,15 @@
           "text": "Yo, that's a hit, son. We regroup and come back harder.",
           "secs": 4.4
         }
-      ]
+      ],
+      "voice": "Dre Way - New York street (kept)"
     },
     "trill": {
       "name": "Trill",
       "clips": [
         {
           "id": "trill-sig",
-          "file": "trill.b64.txt",
+          "file": "trill-sig-v3.b64.txt",
           "events": [
             "intro",
             "take",
@@ -305,91 +310,92 @@
         },
         {
           "id": "trill-roll",
-          "file": "trill-roll.b64.txt",
+          "file": "trill-roll-v3.b64.txt",
           "events": [
             "roll"
           ],
           "text": "Let it ride, homie. Fremont lights, big money on the table.",
-          "secs": 4.1
+          "secs": 4.4
         },
         {
           "id": "trill-take",
-          "file": "trill-take.b64.txt",
+          "file": "trill-take-v3.b64.txt",
           "events": [
             "take",
             "fightwin"
           ],
           "text": "House always wins, homie, and the house is me now.",
-          "secs": 3.7
+          "secs": 4.1
         },
         {
           "id": "trill-rent",
-          "file": "trill-rent.b64.txt",
+          "file": "trill-rent-v3.b64.txt",
           "events": [
             "rent",
             "daily"
           ],
           "text": "Cash out, homie. The Strip paid in full tonight.",
-          "secs": 3.2
+          "secs": 3.5
         },
         {
           "id": "trill-lose",
-          "file": "trill-lose.b64.txt",
+          "file": "trill-lose-v3.b64.txt",
           "events": [
             "lose",
             "toll"
           ],
           "text": "Bad hand, homie. Shuffle up, we takin' it back.",
-          "secs": 3.6
+          "secs": 3.7
         }
-      ]
+      ],
+      "voice": "Gotham Boss (low, gritty kingpin)"
     },
     "jsmooth": {
       "name": "J Smooth",
       "clips": [
         {
           "id": "jsmooth-sig",
-          "file": "j-smooth.b64.txt",
+          "file": "jsmooth-sig-v3.b64.txt",
           "events": [
             "intro",
             "take",
             "fightwin"
           ],
           "text": "Easy, dun. Myrtle to Flushing, rent's due on every corner. No shorts, no excuses.",
-          "secs": 6
+          "secs": 7.8
         },
         {
           "id": "jsmooth-roll",
-          "file": "j-smooth-roll.b64.txt",
+          "file": "jsmooth-roll-v3.b64.txt",
           "events": [
             "roll"
           ],
           "text": "Easy now, dun. Smooth roll, let the bones do the talkin'.",
-          "secs": 4.6
+          "secs": 4.9
         },
         {
           "id": "jsmooth-take",
-          "file": "j-smooth-take.b64.txt",
+          "file": "jsmooth-take-v3.b64.txt",
           "events": [
             "take",
             "fightwin"
           ],
           "text": "Myrtle Ave belong to J Smooth now, dun. Real quiet, real smooth.",
-          "secs": 6.1
+          "secs": 6.3
         },
         {
           "id": "jsmooth-rent",
-          "file": "j-smooth-rent.b64.txt",
+          "file": "jsmooth-rent-v3.b64.txt",
           "events": [
             "rent",
             "daily"
           ],
           "text": "Rent's due, dun. Every corner, every floor, no excuses.",
-          "secs": 5.4
+          "secs": 5.9
         },
         {
           "id": "jsmooth-lose",
-          "file": "j-smooth-lose.b64.txt",
+          "file": "jsmooth-lose-v3.b64.txt",
           "events": [
             "lose",
             "toll"
@@ -397,7 +403,22 @@
           "text": "Took a loss, dun. Keep it smooth, we get it back.",
           "secs": 4
         }
-      ]
+      ],
+      "voice": "Silas (low, hoarse, quiet menace)"
+    }
+  },
+  "music": {
+    "theme": {
+      "file": "beat-hiphop.mp3.b64",
+      "format": "base64 text of audio/mpeg; decode then loop",
+      "title": "Concrete Crown (Street Empire theme)",
+      "bpm": 84,
+      "key": "F minor",
+      "secs": 22.9,
+      "loop": true,
+      "source": "Original composition written and synthesized in code (numpy sine/noise oscillators) for Street Empire on 2026-12-17. No samples, no loops, no AI music service, no third-party audio of any kind.",
+      "license": "Owned outright by Denarius Arrington / Street Empire. No copyright claims from anyone else are possible because no outside material was used.",
+      "sha256": "1f77a90836acb4324a8a21eb272f619167b78165b3bdf513b679e0a8e1edc36e"
     }
   }
 }
